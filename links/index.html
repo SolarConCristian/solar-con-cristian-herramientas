@@ -100,7 +100,14 @@ nav{display:flex;flex-direction:column;gap:14px;margin-top:28px}
 .wah{display:flex;align-items:center;gap:8px;padding:7px 10px;background:rgba(0,0,0,.25);font:600 11px var(--body);color:#effff4}
 .wah i{width:20px;height:20px;border-radius:50%;background:var(--am) url(cristian.jpg) center/cover;flex:none}
 /* 6 instagram */
-.bar:nth-child(7){animation-delay:.48s}
+.bar:nth-child(7){animation-delay:.48s}.bar:nth-child(8){animation-delay:.56s}
+.prop-preview{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:10px}
+.prop-preview .prop-sheet{min-width:0;border:1px solid rgba(255,255,255,.14);border-radius:10px;background:rgba(8,12,9,.42);padding:8px 9px;display:grid;grid-template-rows:auto repeat(3,1fr);align-items:center;gap:3px}
+.prop-preview .prop-sheet:last-child{border-color:rgba(216,244,88,.38)}
+.prop-preview .prop-title{color:var(--li);font:500 9px/1.2 var(--body);letter-spacing:.075em;white-space:nowrap}
+.prop-preview .prop-line{display:flex;align-items:center;justify-content:space-between;gap:4px;color:var(--tx);font:500 10px/1.2 var(--body);white-space:nowrap}
+.prop-preview .prop-line i{width:clamp(8px,15%,26px);height:3px;flex-shrink:0;border-radius:3px;background:rgba(255,255,255,.3)}
+.prop-preview .prop-sheet:last-child .prop-line i{background:var(--li);opacity:.65}
 .ig{position:absolute;inset:0;display:flex;gap:12px;padding:12px 14px;align-items:center}
 .igp{flex:none;width:86px;text-align:center}
 .igp i{display:block;width:46px;height:46px;margin:0 auto 6px;border-radius:50%;background:var(--am) url(cristian.jpg) center/cover;box-shadow:0 0 0 2px #07080b,0 0 0 4px var(--am)}
@@ -170,6 +177,10 @@ footer a{color:inherit}
 
     <a class="bar glass" href="../auditor-propuestas-solares.html">
       <div class="top"><div><span class="tag">Antes de firmar</span><b>Revisa tu propuesta solar</b><span class="sub">Compara pago, producción y costo total</span></div><span class="go" aria-hidden="true">↗</span></div>
+      <div class="sim prop-preview" aria-hidden="true">
+        <div class="prop-sheet"><span class="prop-title">PROPUESTA A</span><span class="prop-line">Pago mensual<i></i></span><span class="prop-line">Producción<i></i></span><span class="prop-line">Costo total<i></i></span></div>
+        <div class="prop-sheet"><span class="prop-title">PROPUESTA B</span><span class="prop-line">Pago mensual<i></i></span><span class="prop-line">Producción<i></i></span><span class="prop-line">Costo total<i></i></span></div>
+      </div>
     </a>
 
     <a class="bar" href="https://forms.gle/PQHGJS21RnGeX22AA">
